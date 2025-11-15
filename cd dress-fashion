@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lisa Fashion</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #0a2a66;
+    }
+    header {
+      background: #0a2a66;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+    }
+    nav {
+      background: #0d3c91;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 18px;
+    }
+    .hero {
+      padding: 60px;
+      text-align: center;
+      background: #e6f0ff;
+    }
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+    .shop-section {
+      padding: 40px;
+      text-align: center;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .product {
+      border: 2px solid #0a2a66;
+      border-radius: 10px;
+      padding: 15px;
+      background: #f8fbff;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .contact-section {
+      padding: 40px;
+      background: #f0f4ff;
+      text-align: center;
+    }
+    footer {
+      margin-top: 40px;
+      background: #0a2a66;
+      padding: 20px;
+      color: #fff;
+      text-align: center;
+    }
+  </style>
+</head>
+<body><header>
+  Lisa Fashion
+</header><nav>
+  <a href="#home">Home</a>
+  <a href="#shop">Shop</a>
+  <a href="#contact">Contact</a>
+</nav><section class="hero" id="home">
+  <h1>Welcome to Lisa Fashion</h1>
+  <p>We provide top–quality fashion products with fast delivery across the country.</p>
+</section><section class="shop-section" id="shop">
+  <h2>Our Shop</h2>
+  <div class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1593032465171-45c1f24ed0eb?w=600" />
+      <h3>Beautiful Salwar Kamiz</h3>
+      <p>Price: $50</p>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1600185366643-b936b1ef50d7?w=600" />
+      <h3>Elegant Panjabi</h3>
+      <p>Price: $35</p>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1586302818430-d1ae25a4f88c?w=600" />
+      <h3>Men's Casual Shirt</h3>
+      <p>Price: $32</p>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1520975913244-ccac06ab4bfb?w=600" />
+      <h3>Stylish Pants</h3>
+      <p>Price: $40</p>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1578677017251-3e0d3dbe8d1d?w=600" />
+      <h3>Traditional Saree</h3>
+      <p>Price: $70</p>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1520975912346-c9b0f3e38f11?w=600" />
+      <h3>Girls Frock</h3>
+      <p>Price: $45</p>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1593032472128-bcbdc3c82f45?w=600" />
+      <h3>Elegant Gown</h3>
+      <p>Price: $80</p>
+    </div>
+  </div>
+</section><section class="contact-section" id="contact">
+  <h2>Contact Us</h2>
+  <p>Phone: 01747082043</p>
+  <p>Email: lalisakhan12@gmail.com</p>
+  <p>Address: Dhaka, Bangladesh</p>
+</section><footer>
+  © 2025 Lisa Fashion — All Rights Reserved
+</footer></body>
+</html>
